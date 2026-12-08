@@ -8,4 +8,5 @@ This notebook takes the on-chain data from an account and it amortizes every acc
 Take a peak here to see how it looks here.
 The on-chain data is taken from the Bitcoin account and then it is reconciled per month.
  
-[The Bitcoin Ledger Monthly Bank Reconciliation Totals](.BTC_accounting/blob/main/bitcoin_reconciliation_detailed_2026.pdf)
+[The Bitcoin Ledger Monthly Bank Reconciliation Totals](https://github.com/ggalarza1/BTC_accounting/blob/main/bitcoin_reconciliation_detailed_2026.pdf)
+
