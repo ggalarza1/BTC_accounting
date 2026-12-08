@@ -4,3 +4,5 @@ Most of these projects have been vibe coded with the help of an agent using Clau
 
 Bitcoin Ledger Bank Statement
 This notebook takes the on-chain data from an account and it amortizes every account monthly. It shows the Income statement and the Cash Flow statement. 
+
+[![Document Preview](./ggalarza1/BTC_accounting/blob/main/bitcoin_reconciliation_detailed_2026.pdf)](./ggalarza1/BTC_accounting/blob/main/bitcoin_reconciliation_detailed_2026.pdf)
